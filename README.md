@@ -15,4 +15,9 @@ List of Blockchain Identity Projects
 12. [Evernym](https://www.evernym.com/)
 13. [Zug ID](https://ezug.ch/en/)
 14. [LegiDoc](https://legidoc.com/)
+15. [Kilt](https://www.kilt.io/)
+16. [Proof of Humanity](https://proofofhumanity.id/)
+17. [Spruce ID](https://spruceid.com/)
+18. [Talao](https://www.talao.io/)
+
 
