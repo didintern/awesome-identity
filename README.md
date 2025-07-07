@@ -3,18 +3,16 @@ List of Blockchain Identity Projects
 
 1. [Holonym](https://human.tech/)
 2. [World](https://world.org/)
-3. [Zupass] ()
-4. Polygon ID
-5. Semaphore
-6. Sismo
-7. Civic
-8. Bloom Protocol
-9. Fractal ID
-10. Veramo
-11. Jolocom
-12. Selfkey
-13. Dock.io
-14. Evernym/Trinsic
-15. Zug ID
-16. LegiDoc
-17. 
+3. [Zupass](https://zupass.org/)
+4. [Privado ID](https://www.privado.id/)
+5. [Semaphore](https://semaphore.pse.dev/)
+6. [Sismo](https://www.sismo.io/)
+7. [Civic Auth](https://www.civic.com/)
+8. [Bloom](https://bloom.co/)
+9. [Fractal ID](https://web.fractal.id/)
+10. [Veramo](https://veramo.io/)
+11. [Dock.io](https://www.dock.io/)
+12. [Evernym](https://www.evernym.com/)
+13. [Zug ID](https://ezug.ch/en/)
+14. [LegiDoc](https://legidoc.com/)
+
