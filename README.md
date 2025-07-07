@@ -1,8 +1,8 @@
 # awesome-identity
 List of Blockchain Identity Projects
 
-1. [Holonym] (https://human.tech/)
-2. [World] (https://world.org/)
+1. [Holonym](https://human.tech/)
+2. [World](https://world.org/)
 3. [Zupass] ()
 4. Polygon ID
 5. Semaphore
