@@ -1,0 +1,46 @@
+name: Suggest a project
+description: Propose a project, standard, or resource for the list, or report a status change.
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of suggestion
+      options:
+        - Add a new entry
+        - Update an existing entry (rename, new link, new status)
+        - Move an entry to the Archive
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      description: Website, repository, or specification.
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Suggested section
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+      description: Neutral and factual, ending with a period.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for status changes
+      description: For renames, acquisitions, or shutdowns, link an announcement or news article.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: Do you work for, advise, or hold a financial interest in this project?
